@@ -40,3 +40,4 @@ body > header.header { box-shadow: 0 5px 0 #e6e6e6; }
 
 @media (prefers-reduced-motion: reduce) { .ncb-card, .ncb-card::before { transition: none; } }
 @media (max-width: 767px) { .section.hero { height: 240px; } .ncb-hero-title { font-size: 26px; } }
+.section.hero .search-icon { top: auto; bottom: 18px; transform: none; z-index: 1; }
