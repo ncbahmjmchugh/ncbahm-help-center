@@ -1,0 +1,6 @@
+.ncb-wrap { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+.ncb-wrap h2 { color: #0f3c47; margin: 32px 0 16px; }
+.ncb-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.ncb-card { display: block; padding: 20px; border: 1px solid #d5dee3; border-radius: 8px; color: #334155; }
+.ncb-card strong { display: block; color: #0f3c47; margin-bottom: 6px; }
+.ncb-card:hover { border-color: #0f3c47; text-decoration: none; }
