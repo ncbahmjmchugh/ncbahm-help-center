@@ -15,14 +15,14 @@ body > header.header { box-shadow: 0 4px 0 #e6edf5; }
 
 .ncb-wrap { max-width: 1100px; margin: 48px auto; padding: 0 20px; }
 .ncb-wrap h2 { color: #0a3345; font-size: 30px; margin: 44px 0 20px; }
-.ncb-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.ncb-roles { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.ncb-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.ncb-roles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
 .ncb-card, .ncb-card:visited { display: block; padding: 24px 22px; background: #fff; border: 1px solid #dbe4f0; border-top: 4px solid #4a4f8c; border-radius: 12px; color: #364f6b; box-shadow: 0 6px 20px rgba(10,51,69,.06); transition: transform .18s, box-shadow .18s; }
 .ncb-card strong { display: block; color: #0a3345; font-size: 16px; margin-bottom: 8px; }
 .ncb-card:hover, .ncb-card:focus { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(10,51,69,.16); text-decoration: none; }
 
 /* Audience tiles, same colors as the portal sign-in page */
-.ncb-roles .ncb-card { text-align: center; border-width: 1px; font-size: 13px; }
+.ncb-roles .ncb-card { text-align: center; border-width: 1px; font-size: 13px; padding: 22px 12px; }
 .ncb-card svg { display: block; width: 36px; height: 36px; margin: 0 auto 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .ncb-roles .ncb-a { background: #f8fcff; border-color: #91c8ed; }
 .ncb-roles .ncb-d { background: #fbfefd; border-color: #9fd1c3; }
